@@ -22,7 +22,7 @@ import java.awt.event.MouseEvent;
 import javax.swing.JLabel;
 import javax.swing.SwingConstants;
 import javax.swing.border.EmptyBorder;
-import se.trixon.almond.util.GraphicsHelper;
+import se.trixon.almond.swing.GraphicsHelper;
 import se.trixon.yaya.PopupManager;
 import se.trixon.yaya.ThemeManager;
 import se.trixon.yaya.scorecard.rules.GameCell;

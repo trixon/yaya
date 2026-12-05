@@ -22,8 +22,8 @@ import java.util.Locale;
 import java.util.ResourceBundle;
 import org.apache.commons.lang3.StringUtils;
 import org.apache.commons.lang3.Strings;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.core.SystemHelper;
+import se.trixon.almond.swing.SwingHelper;
 import se.trixon.yaya.scorecard.rules.RuleManager;
 
 public final class Help {
@@ -128,10 +128,10 @@ public final class Help {
                         tbody(
                                 each(cellRules, cellRule
                                         -> tr(
-                                        td(cellRule.title),
-                                        td(cellRule.max).withStyle("text-align: right;"),
-                                        td(cellRule.desc())
-                                )
+                                                td(cellRule.title),
+                                                td(cellRule.max).withStyle("text-align: right;"),
+                                                td(cellRule.desc())
+                                        )
                                 )
                         ),
                         p()

@@ -19,11 +19,12 @@ import java.awt.event.ActionEvent;
 import org.openide.awt.ActionID;
 import org.openide.awt.ActionRegistration;
 import org.openide.util.NbBundle;
+import se.trixon.almond.core.PomInfo;
+import se.trixon.almond.core.SystemHelper;
 import se.trixon.almond.nbp.core.ModuleHelper;
 import se.trixon.almond.nbp.dialogs.NbAbout;
-import se.trixon.almond.util.PomInfo;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.swing.AboutModel;
+import se.trixon.almond.swing.AboutModel;
+import se.trixon.almond.swing.SwingHelper;
 import se.trixon.yaya.Yaya;
 
 /**
@@ -45,7 +46,7 @@ public final class RootAboutAction extends BaseAction {
         var pomInfo = new PomInfo(Yaya.class, "se.trixon.yaya", "main");
         var aboutModel = new AboutModel(
                 SystemHelper.getBundle(Yaya.class, "about"),
-                SystemHelper.getResourceAsImageIcon(Yaya.class, "logo.png")
+                SwingHelper.getResourceAsImageIcon(Yaya.class, "logo.png")
         );
         aboutModel.setAppDate(ModuleHelper.getBuildTime(Yaya.class));
         aboutModel.setAppVersion(pomInfo.getVersion());

@@ -18,8 +18,8 @@ package se.trixon.yaya;
 import javax.swing.Action;
 import javax.swing.DefaultComboBoxModel;
 import org.openide.awt.Actions;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.swing.DelayedResetRunner;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.swing.DelayedResetRunner;
 import se.trixon.yaya.themes.Theme;
 
 /**

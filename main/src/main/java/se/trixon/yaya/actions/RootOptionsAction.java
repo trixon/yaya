@@ -23,8 +23,8 @@ import org.openide.awt.ActionID;
 import org.openide.awt.ActionReference;
 import org.openide.awt.ActionRegistration;
 import org.openide.util.NbBundle;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.swing.SwingHelper;
 import se.trixon.yaya.OptionsPanel;
 
 /**

@@ -17,9 +17,9 @@ package se.trixon.yaya.scorecard.rules;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
 import java.io.IOException;
-import org.apache.commons.io.IOUtils;
+import java.nio.charset.StandardCharsets;
 import org.openide.util.Exceptions;
-import se.trixon.almond.util.SystemHelper;
+import se.trixon.almond.core.SystemHelper;
 import se.trixon.yaya.Yaya;
 
 /**
@@ -47,7 +47,11 @@ public abstract class RuleProvider {
 
     private String getDefinition() {
         try (var inputStream = getClass().getResourceAsStream("/" + SystemHelper.getPackageAsPath(getClass()) + mId)) {
-            return IOUtils.toString(inputStream, "UTF-8");
+            if (inputStream == null) {
+                System.out.println("Resource not found: " + mId);
+                return "";
+            }
+            return new String(inputStream.readAllBytes(), StandardCharsets.UTF_8);
         } catch (IOException ex) {
             Exceptions.printStackTrace(ex);
             System.out.println("Caused by: " + mId);

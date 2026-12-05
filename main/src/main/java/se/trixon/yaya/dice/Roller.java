@@ -18,7 +18,7 @@ package se.trixon.yaya.dice;
 import java.awt.image.AffineTransformOp;
 import java.awt.image.BufferedImage;
 import java.util.Random;
-import se.trixon.almond.util.GraphicsHelper;
+import se.trixon.almond.swing.GraphicsHelper;
 import se.trixon.yaya.dice.data.image.DiceImage;
 
 /**

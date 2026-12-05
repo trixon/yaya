@@ -15,7 +15,14 @@
  */
 package se.trixon.yaya;
 
-import static j2html.TagCreator.*;
+import static j2html.TagCreator.body;
+import static j2html.TagCreator.each;
+import static j2html.TagCreator.h1;
+import static j2html.TagCreator.html;
+import static j2html.TagCreator.table;
+import static j2html.TagCreator.tbody;
+import static j2html.TagCreator.td;
+import static j2html.TagCreator.tr;
 import java.util.ArrayList;
 import java.util.Comparator;
 import javax.swing.JButton;
@@ -24,9 +31,9 @@ import javax.swing.border.EmptyBorder;
 import org.openide.DialogDisplayer;
 import org.openide.NotifyDescriptor;
 import org.openide.awt.Actions;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.swing.SwingHelper;
-import se.trixon.almond.util.swing.dialogs.HtmlPanel;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.swing.SwingHelper;
+import se.trixon.almond.swing.dialogs.HtmlPanel;
 
 /**
  *
@@ -56,10 +63,10 @@ public class GameOverDialog {
                                 tbody(
                                         each(gameOverItems, gameOverItem
                                                 -> tr(
-                                                td(Integer.toString(gameOverItem.position)),
-                                                td(gameOverItem.player.getName()).withStyle("width:100%;"),
-                                                td(Integer.toString(gameOverItem.score)).withStyle("text-align: right;")
-                                        ).withStyle("border-bottom: 1px solid #ddd;")
+                                                        td(Integer.toString(gameOverItem.position)),
+                                                        td(gameOverItem.player.getName()).withStyle("width:100%;"),
+                                                        td(Integer.toString(gameOverItem.score)).withStyle("text-align: right;")
+                                                ).withStyle("border-bottom: 1px solid #ddd;")
                                         )
                                 )
                         ).withStyle("font-size: 180%;width:100%;")

@@ -17,15 +17,11 @@ package se.trixon.yaya.boot;
 
 import com.formdev.flatlaf.FlatLightLaf;
 import java.awt.Color;
-import javax.swing.JFrame;
 import javax.swing.UIManager;
 import org.openide.modules.OnStart;
-import org.openide.windows.WindowManager;
-import se.trixon.almond.nbp.Almond;
 import se.trixon.almond.nbp.NbHelper;
-import se.trixon.almond.util.GraphicsHelper;
+import se.trixon.almond.swing.GraphicsHelper;
 import se.trixon.yaya.Options;
-import se.trixon.yaya.Yaya;
 
 /**
  *
@@ -122,16 +118,5 @@ public class DoOnStart implements Runnable {
 
     @Override
     public void run() {
-        var windowManager = WindowManager.getDefault();
-        windowManager.invokeWhenUIReady(() -> {
-            Almond.setFrame((JFrame) windowManager.getMainWindow());
-
-            var frame = (JFrame) windowManager.getMainWindow();
-            var contentPane = frame.getRootPane().getContentPane();
-            contentPane.removeAll();
-            contentPane.setBackground(BACKGROUND_COLOR);
-            frame.setBackground(BACKGROUND_COLOR);
-            contentPane.add(Yaya.getInstance().getPanel());
-        });
     }
 }

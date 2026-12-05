@@ -18,7 +18,7 @@ package se.trixon.yaya.dice;
 import java.util.ArrayList;
 import java.util.concurrent.atomic.AtomicBoolean;
 import javax.swing.JPanel;
-import se.trixon.almond.util.GlobalState;
+import se.trixon.almond.core.GlobalState;
 import se.trixon.yaya.Player.Handedness;
 
 /**

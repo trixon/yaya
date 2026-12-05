@@ -18,7 +18,7 @@ package se.trixon.yaya.scorecard.rules;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import java.util.HashMap;
 import java.util.TreeSet;
-import se.trixon.almond.util.StringHelper;
+import se.trixon.almond.core.StringHelper;
 import se.trixon.yaya.Yaya;
 
 /**

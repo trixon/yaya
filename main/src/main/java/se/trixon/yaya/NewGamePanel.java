@@ -19,7 +19,7 @@ import java.util.Arrays;
 import javax.swing.DefaultComboBoxModel;
 import javax.swing.JPanel;
 import org.openide.util.NbBundle;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.yaya.scorecard.rules.Rule;
 import se.trixon.yaya.scorecard.rules.RuleManager;
 

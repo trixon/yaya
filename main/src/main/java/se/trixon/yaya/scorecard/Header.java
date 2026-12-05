@@ -16,7 +16,7 @@
 package se.trixon.yaya.scorecard;
 
 import javax.swing.SwingConstants;
-import se.trixon.almond.util.GraphicsHelper;
+import se.trixon.almond.swing.GraphicsHelper;
 import se.trixon.yaya.Options;
 import se.trixon.yaya.ThemeManager;
 import se.trixon.yaya.scorecard.rules.Rule;

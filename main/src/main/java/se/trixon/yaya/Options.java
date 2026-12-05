@@ -17,9 +17,8 @@ package se.trixon.yaya;
 
 import org.apache.commons.lang3.StringUtils;
 import org.openide.util.NbPreferences;
-import se.trixon.almond.util.OptionsBase;
-import static se.trixon.almond.util.OptionsBase.KEY_FULL_SCREEN;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.core.OptionsBase;
+import se.trixon.almond.swing.SwingHelper;
 import se.trixon.yaya.scorecard.rules.GameVariant;
 
 /**
