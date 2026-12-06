@@ -19,16 +19,6 @@
         <dependency>
             <groupId>se.trixon.almond</groupId>
             <artifactId>swing</artifactId>
-            <exclusions>
-                <exclusion>
-                    <groupId>org.apache.commons</groupId>
-                    <artifactId>commons-text</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>commons-io</groupId>
-                    <artifactId>commons-io</artifactId>
-                </exclusion>
-            </exclusions>
         </dependency>
         <dependency>
             <groupId>se.trixon.almond</groupId>
@@ -37,12 +27,6 @@
         <dependency>
             <groupId>se.trixon.almond</groupId>
             <artifactId>nbp</artifactId>
-            <exclusions>
-                <exclusion>
-                    <groupId>commons-io</groupId>
-                    <artifactId>commons-io</artifactId>
-                </exclusion>
-            </exclusions>
         </dependency>
 
         <!--Other-->
